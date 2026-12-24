@@ -5,10 +5,8 @@ print("=" * 50)
 print("          ELECTRICITY BILL CALCULATOR")
 print("          Billing Cycle: Nov-Dec 2026")
 print("=" * 50)
-
 # Customer information
 customer_name = input("Enter your name: ").strip()
-
 # Electricity consumption validation
 try:
     units_consumed = int(input("Enter units consumed: "))
